@@ -12,6 +12,7 @@ A modern, glass-inspired TikTok LIVE chat overlay for Windows.
 * Modern dark glass-inspired interface
 ![Screenshot 1](1.png)
 ![Screenshot 2](22.png)
+![Screenshot 3](3.png)
 
 ## Download
 
